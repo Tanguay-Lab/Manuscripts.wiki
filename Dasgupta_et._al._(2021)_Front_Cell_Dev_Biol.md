@@ -68,7 +68,7 @@ Chou CH, Shrestha S, Yang CD, Chang NW, Lin YL, Liao KW, . . . , and Huang HD. (
 
 Friedlander MR, Mackowiak SD, Li N, Chen W, and Rajewsky N. (2012). miRDeep2 accurately identifies known and hundreds of novel microRNA genes in seven animal clades. Nucleic Acids Research. 40(1): 37-52. https://doi.org/10.1093/nar/gkr688.
 
-Garcia GR, Shankar P, Dunham CL, Garcia A, La Du JK, Truong L, . . . , and Tanguay RL. (2018). Signaling events downstream of AHR activation that contribute to toxic responses: The functional role of an AHR-dependent long noncoding RNA (slincR) using the zebrafish model. Environmental Health Perspectives. 126(11): 117002. https://doi.org/10.1289/EHP3281.
+Garcia GR, Shankar P, Dunham CL, Garcia A, La Du JK, Truong L, . . . , and Tanguay RL. (2018). [Signaling events downstream of AHR activation that contribute to toxic responses: The functional role of an AHR-dependent long noncoding RNA (*slincR*) using the zebrafish model](https://github.com/Tanguay-Lab/Manuscripts/wiki/Garcia_et_al_(2018)_Environ_Health_Persp). Environmental Health Perspectives. 126(11): 117002. https://doi.org/10.1289/EHP3281.
 
 Gentleman RC, Carey VJ, Bates DM, Bolstad B, Dettling M, Dudoit S, . . . , and Zhang J. (2004). Bioconductor: Open software development for computational biology and bioinformatics. Genome Biology. 5(10): R80. https://doi.org/10.1186/gb-2004-5-10-r80.
 
