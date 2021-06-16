@@ -64,3 +64,8 @@ Flame retardant chemicals (FRCs) commonly added to many consumer products presen
 ### R Code and Related Files
 * [SI1 – Noyes Hit Call Comparison R Script](https://github.com/Tanguay-Lab/Manuscripts/tree/main/Truong_et_al._(2020)_Reprod_Toxicol/Files/Hit_Comparison)
 * [SI2 – Classification Model R script](https://github.com/Tanguay-Lab/Manuscripts/tree/main/Truong_et_al._(2020)_Reprod_Toxicol/Files/Classification_Model)
+
+<br>
+
+### Copyright
+Copyright © 2020 Truong, Marvel, Reif, Thomas, Pande, Dasgupta, Simonich, Waters, and Tanguay. This is an open-access article distributed under the terms of the [Creative Commons Attribution License (CC BY-NC-ND)](https://creativecommons.org/licenses/by-nc-nd/4.0/).
