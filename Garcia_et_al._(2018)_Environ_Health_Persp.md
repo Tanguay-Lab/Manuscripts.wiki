@@ -53,3 +53,8 @@ Supplemental File [Cartilage_morphometrics.R](https://github.com/Tanguay-Lab/Man
 Supplemental File [Differential_expression_custom_script.R](https://github.com/Tanguay-Lab/Manuscripts/blob/main/Garcia_et_al_(2018)_Environ_Health_Persp/Files/Differential_expression_custom_script.R)
 
 Supplemental File [sampleInfo.txt](https://github.com/Tanguay-Lab/Manuscripts/blob/main/Garcia_et_al_(2018)_Environ_Health_Persp/Files/sampleInfo.txt)
+
+<br>
+
+### Copyright
+Copyright © 2020 Garcia, Shankar, Dunham, Garcia, La Du, Truong, Tilton, and Tanguay. 
