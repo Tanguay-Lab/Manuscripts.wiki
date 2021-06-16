@@ -144,3 +144,10 @@ Supplemental File [make_html_2012_CLD.pl](https://github.com/Tanguay-Lab/Manuscr
 Supplemental File [miRDeep2_2012_CLD.pl](https://github.com/Tanguay-Lab/Manuscripts/blob/main/Dasgupta_et._al._(2021)_Front_Cell_Dev_Biol/Files/miRDeep2_2012_CLD.pl)
 
 Supplemental File [Differential_miRNA_analysis_custom_script.R](https://github.com/Tanguay-Lab/Manuscripts/blob/main/Dasgupta_et._al._(2021)_Front_Cell_Dev_Biol/Files/Differential_miRNA_analysis_custom_script.R)
+
+<br>
+
+### Copyright
+Copyright © 2021 Dasgupta, Dunham, Truong, Simonich, Sullivan and Tanguay. This is an open-access article distributed under the terms of the [Creative Commons Attribution License](https://creativecommons.org/licenses/by/4.0/) (CC BY). The use, distribution or reproduction in other forums is permitted, provided the original author(s) and the copyright owner(s) are credited and that the original publication in this journal is cited, in accordance with accepted academic practice. No use, distribution or reproduction is permitted which does not comply with these terms.
+
+
