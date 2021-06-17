@@ -1,7 +1,7 @@
 # Coupling Genome-wide Transcriptomics and Developmental Toxicity Profiles in Zebrafish to Characterize Polycyclic Aromatic Hydrocarbon (PAH) Hazard
 
 Prarthana Shankar<sup>1</sup>, Mitra C Geier<sup>1</sup>, Lisa Truong<sup>1</sup>, Ryan S McClure<sup>2</sup>, Paritosh Pande<sup>2</sup>, Katrina M Waters<sup>2</sup>, Robert L Tanguay<sup>2</sup>
-br><br>
+<br><br>
 ### Author affiliations:
   1. Department of Environmental and Molecular Toxicology, the Sinnhuber Aquatic Research Laboratory and the Environmental Health Sciences Center at Oregon State University, Corvallis, Oregon 97331, USA.
   2. Biological Sciences Division, Pacific Northwest Laboratory, 902 Battelle Boulevard, P.O. Box 999, Richland, Washington 99352 USA.
