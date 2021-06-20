@@ -3,7 +3,7 @@
 Gloria R. Garcia<sup>1</sup>, Prarthana Shankar<sup>1</sup>, Cheryl L. Dunham<sup>1</sup>, Abraham Garcia<sup>1</sup>, Jane K. La Du<sup>1</sup>, Lisa Truong<sup>1</sup>, Susan C. Tilton<sup>1</sup>, and Robyn L. Tanguay<sup>1</sup>
 <br><br>
 ### Author affiliations:
-  1. The Sinnhuber Aquatic Research Laboratory, Department of Environmental and Molecular Toxicology, Environmental Health Sciences Center, Oregon State University, Corvallis, Oregon, United States
+  1. The Sinnhuber Aquatic Research Laboratory, Department of Environmental and Molecular Toxicology, and Environmental Health Sciences Center, Oregon State University, Corvallis, Oregon, USA
 
 <br>
 
