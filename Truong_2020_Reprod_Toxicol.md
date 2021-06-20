@@ -3,16 +3,18 @@
 Lisa Truong<sup>1</sup>, Skylar Marvel<sup>2</sup>, David M Reif<sup>2</sup>, Dennis G Thomas<sup>3</sup>, Paritosh Pande<sup>3</sup>, Subham Dasgupta<sup>1</sup>, Michael T Simonich<sup>1</sup>, Katrina M Waters<sup>1,3</sup>, Robyn L Tanguay<sup>1</sup>
 <br><br>
 ### Author affiliations:
-  1. Department of Environmental and Molecular Toxicology, the Sinnhuber Aquatic Research Laboratory and the Environmental Health Sciences Center at Oregon State University, Corvallis, OR, USA
-  2. Bioinformatics Research Center, Department of Biological Sciences, North Carolina State University, Raleigh, NC, USA
-  3. Biological Sciences Division, Pacific Northwest Laboratory, 902 Battelle Boulevard, P.O. Box 999, Richland, WA 99352 USA
+  1. The Sinnhuber Aquatic Research Laboratory, Department of Environmental and Molecular Toxicology, and Environmental Health Sciences Center, Oregon State University, Corvallis, Oregon, USA
+  2. Bioinformatics Research Center, Department of Biological Sciences, North Carolina State University, Raleigh, North Carolina, USA
+  3. Biological Sciences Division, Pacific Northwest Laboratory, 902 Battelle Boulevard, P.O. Box 999, Richland, Washington 99352, USA
 
 <br>
 
 ## Citation
 Please cite the following if you use information or files from this repository:
-<br><br><br>
-Truong L, Marvel S, Reif DM, Thomas D, Pande P, Dasgupta S, Simonich MT, Waters KM, and Tanguay RL. (2020). The multi-dimensional embryonic zebrafish platform predicts flame retardant bioactivity. Reproductive Toxicology. doi:[10.1016/j.reprotox.2020.08.007](https://doi.org/10.1016/j.reprotox.2020.08.007).
+
+<br>
+
+>Truong L, Marvel S, Reif DM, Thomas D, Pande P, Dasgupta S, Simonich MT, Waters KM, and Tanguay RL. (2020). The multi-dimensional embryonic zebrafish platform predicts flame retardant bioactivity. *Reproductive Toxicology*. **96**: 359-369. doi:[10.1016/j.reprotox.2020.08.007](https://doi.org/10.1016/j.reprotox.2020.08.007).
 
 <br>
 
