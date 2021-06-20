@@ -3,9 +3,9 @@
 Lisa Truong<sup>1</sup>, Skylar Marvel<sup>2</sup>, David M Reif<sup>2</sup>, Dennis G Thomas<sup>3</sup>, Paritosh Pande<sup>3</sup>, Subham Dasgupta<sup>1</sup>, Michael T Simonich<sup>1</sup>, Katrina M Waters<sup>1,3</sup>, Robyn L Tanguay<sup>1</sup>
 <br><br>
 ### Author affiliations:
-  1. Department of Environmental and Molecular Toxicology, the Sinnhuber Aquatic Research Laboratory and the Environmental Health Sciences Center at Oregon State University, Corvallis, OR, USA.
-  2. Bioinformatics Research Center, Department of Biological Sciences, North Carolina State University, Raleigh, NC, USA.
-  3. Biological Sciences Division, Pacific Northwest Laboratory, 902 Battelle Boulevard, P.O. Box 999, Richland, WA 99352 USA.
+  1. Department of Environmental and Molecular Toxicology, the Sinnhuber Aquatic Research Laboratory and the Environmental Health Sciences Center at Oregon State University, Corvallis, OR, USA
+  2. Bioinformatics Research Center, Department of Biological Sciences, North Carolina State University, Raleigh, NC, USA
+  3. Biological Sciences Division, Pacific Northwest Laboratory, 902 Battelle Boulevard, P.O. Box 999, Richland, WA 99352 USA
 
 <br>
 
