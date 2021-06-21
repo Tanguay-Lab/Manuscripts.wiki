@@ -82,5 +82,4 @@ Our study establishes that in zebrafish, *slincR* is recruited to the *sox9b* 5â
 
 ***
 
-### Copyright
 Copyright Â© 2020 Garcia, Shankar, Dunham, Garcia, La Du, Truong, Tilton, and Tanguay. 
