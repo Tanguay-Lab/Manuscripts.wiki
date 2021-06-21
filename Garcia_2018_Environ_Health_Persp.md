@@ -46,7 +46,7 @@ Our study establishes that in zebrafish, *slincR* is recruited to the *sox9b* 5â
 <br>
 
 ## Supplemental Files
-### [Supplemental Methods: CHART Sample Preparation and Table](https://github.com/Tanguay-Lab/Manuscripts/blob/main/Garcia_et_al_(2018)_Environ_Health_Persp/Files/CHART_Sample_Preparation_and_Tables.pdf)
+### [Supplemental Methods: CHART Sample Preparation and Table](https://github.com/Tanguay-Lab/Manuscripts/blob/main/Garcia_et_al_(2018)_Environ_Health_Persp/Files/CHART_Sample_Preparation_and_Table.pdf)
 * Day 1 Embryo collection and exposure
 * Day 2 Dechorionation
 * Day 3 Protocol 1: Crosslinking and Preparation of Nuclei Pellets (Simon Protocol)
