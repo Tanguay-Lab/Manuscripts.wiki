@@ -6,7 +6,7 @@
 </p>
 
 # Manuscripts
-This repository contains manuscripts published by the Tanguay Lab with additional genomic data or code. Click on the DOI link to access the original article. Click on the article title to access supplemental information.
+This repository consists of manuscripts published by the Tanguay Lab containing additional genomic data or code. Click on the DOI link to access the original article. Click on the article title to access supplemental information.
 
 <br>
 
