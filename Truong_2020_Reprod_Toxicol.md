@@ -69,5 +69,6 @@ Flame retardant chemicals (FRCs) commonly added to many consumer products presen
 
 <br>
 
-### Copyright
+***
+
 Copyright © 2020 Truong, Marvel, Reif, Thomas, Pande, Dasgupta, Simonich, Waters, and Tanguay. This is an open-access article distributed under the terms of the [Creative Commons Attribution License (CC BY-NC-ND)](https://creativecommons.org/licenses/by-nc-nd/4.0/).
