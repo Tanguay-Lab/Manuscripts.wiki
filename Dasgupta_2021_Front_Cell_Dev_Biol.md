@@ -135,7 +135,7 @@ Tilton SC, Tal TL, Scroggins SM, Franzosa JA, Peterson ES, Tanguay RL, and Water
 * Tables S1.2 and S1.3 - mRNA and miR data represented as log2 fold changes 
 * Blank cells represent fold changes below statistical or fold change thresholds
 
-### [Table S2 - TFmiR miR-TF-miR interaction data for all FRCs](https://github.com/Tanguay-Lab/Manuscripts/blob/main/Dasgupta_et._al._(2021)_Front_Cell_Dev_Biol/Files/Supplemental_Table_2.xlsx)
+### [Table S2 - TF-miR miR-TF-miR interaction data for all FRCs](https://github.com/Tanguay-Lab/Manuscripts/blob/main/Dasgupta_et._al._(2021)_Front_Cell_Dev_Biol/Files/Supplemental_Table_2.xlsx)
 * Table S2.1 - Only experimentally validated data
 * Table S2.2-2.9 - Both experimentally validated and computationally predicted data
 
@@ -144,8 +144,8 @@ Tilton SC, Tal TL, Scroggins SM, Franzosa JA, Peterson ES, Tanguay RL, and Water
 * Table S3.11 - Data for mRNA targets of miRs 
 
 ### [Figure S1 - Heatmap representing log2 fold changes across FRCs](https://github.com/Tanguay-Lab/Manuscripts/blob/main/Dasgupta_et._al._(2021)_Front_Cell_Dev_Biol/Files/Supplemental_Figure_1.pdf)
-* A - All differentially expressed mRNAs
-* B - All differentially expressed miRs
+* A) - All differentially expressed mRNAs
+* B) - All differentially expressed miRs
 
 ### [Supplemental Script: Differential Gene Expression Custom Script](https://github.com/Tanguay-Lab/Manuscripts/blob/main/Dasgupta_et._al._(2021)_Front_Cell_Dev_Biol/Files/Differential_gene_analysis_custom_script.R)
 * R script for RNA-seq differential gene expression analysis using edgeR
