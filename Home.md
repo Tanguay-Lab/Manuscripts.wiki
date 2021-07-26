@@ -16,6 +16,8 @@ Dasgupta S, Dunham CL, Truong L, Simonich MT, Sullivan CM, and Tanguay RL. (2021
 <br>
 
 ## 2020
+Garland MA, Geier MC, Bugel SM, Shankar P, Dunham CL, Brown JM, Tilton SC, and Tanguay RL. (2020). [Aryl hydrocarbon receptor mediates larval zebrafish fin duplication following exposure to benzofluoranthenes](https://github.com/Tanguay-Lab/Manuscripts/wiki/Garland_2020_Toxicol_Sci). *Toxicological Sciences*. **176**(1): 46-64. doi: [10.1093/toxsci/kfaa063](https://doi.org/10.1093/toxsci/kfaa063).
+
 Truong L, Marvel S, Reif DM, Thomas D, Pande P, Dasgupta S, Simonich MT, Waters KM, and Tanguay RL. (2020). [The multi-dimensional embryonic zebrafish platform predicts flame retardant bioactivity](https://github.com/Tanguay-Lab/Manuscripts/wiki/Truong_2020_Reprod_Toxicol). *Reproductive Toxicology*. **96**: 359-369. doi:[10.1016/j.reprotox.2020.08.007](https://doi.org/10.1016/j.reprotox.2020.08.007).
 
 <br>
