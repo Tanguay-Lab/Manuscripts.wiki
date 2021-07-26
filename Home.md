@@ -24,7 +24,7 @@ Truong L, Marvel S, Reif DM, Thomas D, Pande P, Dasgupta S, Simonich MT, Waters 
 
 ## 2019
 
-Garland MA, Sengupta S, Mathew LK, Truong L, de Jong E, Piersma AH, La Du J, and Tanguay RL. (2019). [Glucocorticoid receptor-dependent induction of *cripto-1* (*one-eyed pinhead*) inhibits zebrafish caudal fin regeneration](https://github.com/Tanguay-Lab/Manuscripts/wiki/Garland_2020_Toxicol_Sci). *Toxicology Reports*. **6**: 529-537. doi: [10.1016/j.toxrep.2019.05.013](https://doi.org/10.1016/j.toxrep.2019.05.013).
+Garland MA, Sengupta S, Mathew LK, Truong L, de Jong E, Piersma AH, La Du J, and Tanguay RL. (2019). [Glucocorticoid receptor-dependent induction of *cripto-1* (*one-eyed pinhead*) inhibits zebrafish caudal fin regeneration](https://github.com/Tanguay-Lab/Manuscripts/wiki/Garland_2019_Toxicol_Rep). *Toxicology Reports*. **6**: 529-537. doi: [10.1016/j.toxrep.2019.05.013](https://doi.org/10.1016/j.toxrep.2019.05.013).
 
 Shankar P, Geier MC, Truong L, McClure RS, Pande P, Waters KM, and Tanguay RL. (2019). [Coupling genome-wide transcriptomics and developmental toxicity profiles in zebrafish to characterize polycyclic aromatic hydrocarbon (PAH) hazard](https://github.com/Tanguay-Lab/Manuscripts/wiki/Shankar_2019_Int_J_Mol_Sci). *International Journal of Molecular Sciences*. **20**(10). doi:[10.1016/j.reprotox.2020.08.007](https://doi.org/10.3390/ijms20102570).
 
