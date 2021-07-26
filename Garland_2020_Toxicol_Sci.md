@@ -3,7 +3,7 @@
 Michael A Garland<sup>1,2</sup>, Mitra C Geier<sup>1,3</sup>, Sean M Bugel<sup>1</sup>, Prarthana Shankar<sup>1</sup>, Cheryl L Dunham<sup>1</sup>, Joseph M Brown<sup>4,5</sup>, Susan C Tilton<sup>1</sup>, Robyn L Tanguay<sup>1</sup>
 <br><br>
 ### Author affiliations:
-  1. The Sinnhuber Aquatic Research Laboratory, Department of Environmental and Molecular Toxicology, Superfund Research Program, Oregon State University, Corvallis, Oregon 97333, USA
+  1. The Sinnhuber Aquatic Research Laboratory, Department of Environmental and Molecular Toxicology, and the Superfund Research Program, Oregon State University, Corvallis, Oregon 97333, USA
   2. Department of Biochemistry and Molecular Medicine, UC Davis School of Medicine, and Institute for Pediatric Regenerative Medicine, Shriners Hospitals for Children-Northern California, Sacramento, California 95817, USA
   3. Department of Pesticide Regulation, California Environmental Protection Agency, Sacramento, California 95814, USA
   4. Computational Biology and Bioinformatics, Pacific Northwest National Laboratories, Richland, Washington 99352, USA
