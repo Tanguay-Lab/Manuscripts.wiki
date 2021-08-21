@@ -1,4 +1,4 @@
-# The multi-dimensional embryonic zebrafish platform predicts flame retardant bioactivity
+# Aryl hydrocarbon receptor mediates larval zebrafish fin duplication following exposure to benzofluoranthenes
 
 Michael A Garland<sup>1,2</sup>, Mitra C Geier<sup>1,3</sup>, Sean M Bugel<sup>1</sup>, Prarthana Shankar<sup>1</sup>, Cheryl L Dunham<sup>1</sup>, Joseph M Brown<sup>4,5</sup>, Susan C Tilton<sup>1</sup>, Robyn L Tanguay<sup>1</sup>
 <br><br>
