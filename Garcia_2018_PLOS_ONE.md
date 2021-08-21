@@ -51,4 +51,4 @@ The aryl hydrocarbon receptor (AHR) is a conserved ligand-activated transcriptio
 
 ***
 
-Copyright © 2018 Garcia, Bugel, Truong, Spagnoli, and Tanguay. 
+Copyright © 2018 Garcia, Bugel, Truong, Spagnoli, and Tanguay. This is an open-access article distributed under the terms of the [Creative Commons Attribution License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
