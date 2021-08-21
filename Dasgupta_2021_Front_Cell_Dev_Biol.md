@@ -18,6 +18,8 @@ Please cite the following if you use information or files from this repository:
 
 Gene Expression Omnibus (GEO) Accession Number: [GSE169013](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE169013)
 <br>
+BioProject Accession Number: [PRJNA714931](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA714931)
+<br>
 Sequence Read Archive (SRA) Accession Number: [SRP310924](https://trace.ncbi.nlm.nih.gov/Traces/sra/?study=SRP310924)
 <br>
 PubMed ID: [33898466](https://pubmed.ncbi.nlm.nih.gov/33898466/)
