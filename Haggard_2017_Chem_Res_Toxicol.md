@@ -19,7 +19,7 @@ Please cite the following if you use information or files from this repository:
 
 Gene Expression Omnibus (GEO) Accession Number: [GSE86834](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE86834)
 <br>
-BioProject Accession Number: [PRJNA353248](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA342665)
+BioProject Accession Number: [PRJNA342665](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA342665)
 <br>
 PubMed ID: [27957850](https://pubmed.ncbi.nlm.nih.gov/27957850/)
 
