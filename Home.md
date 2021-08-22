@@ -5,6 +5,10 @@
   <img width="320" height="180" src="https://i.ytimg.com/vi/nrxqRUEaY2c/mqdefault.jpg">
 </p>
 
+* Also available are the [Manuscripts wiki page](https://github.com/Tanguay-Lab/Manuscripts/wiki) and the [Tanguay Lab Research Page](http://tanguaylab.com)
+
+<br>
+
 # Manuscripts
 This repository consists of manuscripts published by the Tanguay Lab that have additional genomic data or scripts. Click on the DOI link to access the original article. Click on the article title to access supplemental information.
 
