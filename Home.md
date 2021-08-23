@@ -5,7 +5,7 @@
   <img width="320" height="180" src="https://i.ytimg.com/vi/nrxqRUEaY2c/mqdefault.jpg">
 </p>
 
-* Also available are the [Bioinformatics Resources wiki page](https://github.com/Tanguay-Lab/Bioinformatic_Resources/wiki) and the [Tanguay Lab Research Page](http://tanguaylab.com)
+* See also the [Bioinformatics Resources Wiki](https://github.com/Tanguay-Lab/Bioinformatic_Resources/wiki) and the [Tanguay Lab Research Website](http://tanguaylab.com)
 
 <br>
 
