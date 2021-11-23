@@ -18,9 +18,9 @@ Please cite the following if you use information or files from this repository:
 
 <br>
 
-PubMed ID: [29494622](https://pubmed.ncbi.nlm.nih.gov/30398377/)
+PubMed ID: [29494622](https://pubmed.ncbi.nlm.nih.gov/29494622/)
 <br>
-PubMed Central ID: [PMC6371766](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5832240/)
+PubMed Central ID: [PMC6371766](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6371766/)
 
 <br>
 
